@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruairidh McGlynn | Professional Photographer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandBg: '#F9F6F0',
+                        brandText: '#2C2A29',
+                        brandCard: '#EFECE6',
+                        brandAccent: '#A35C3A',
+                        brandAccentHover: '#8A4C2E',
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- AOS Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            background-color: #F9F6F0;
+            color: #2C2A29;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-[#F9F6F0] text-[#2C2A29] selection:bg-[#A35C3A] selection:text-white">
+
+    <!-- Sticky Top Navigation -->
+    <header class="sticky top-0 z-40 bg-[#F9F6F0]/90 backdrop-blur-md border-b border-[#2C2A29]/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-2xl font-bold tracking-tight text-[#2C2A29] flex items-center gap-2">
+                <span data-field="business_name">Ruairidh McGlynn</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#about" class="hover:text-[#A35C3A] transition-colors">About</a>
+                <a href="#estimator" class="hover:text-[#A35C3A] transition-colors">Quote Estimator</a>
+                <a href="#portfolio" class="hover:text-[#A35C3A] transition-colors">Portfolio</a>
+                <a href="#services" class="hover:text-[#A35C3A] transition-colors">Services</a>
+                <a href="#testimonials" class="hover:text-[#A35C3A] transition-colors">Testimonials</a>
+                <a href="#journal" class="hover:text-[#A35C3A] transition-colors">Journal</a>
+                <a href="#contact" class="hover:text-[#A35C3A] transition-colors">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 bg-[#A35C3A] text-white text-sm font-medium rounded-full hover:bg-[#8A4C2E] transition-colors shadow-sm">
+                    Book Session
+                </a>
+                <button id="mobile-menu-btn" class="md:hidden p-2 text-[#2C2A29]">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-20 left-0 w-full bg-[#F9F6F0] border-b border-[#2C2A29]/10 p-6 shadow-xl">
+            <nav class="flex flex-col gap-4 text-lg font-medium">
+                <a href="#about" class="mobile-link hover:text-[#A35C3A]">About</a>
+                <a href="#estimator" class="mobile-link hover:text-[#A35C3A]">Quote Estimator</a>
+                <a href="#portfolio" class="mobile-link hover:text-[#A35C3A]">Portfolio</a>
+                <a href="#services" class="mobile-link hover:text-[#A35C3A]">Services</a>
+                <a href="#testimonials" class="mobile-link hover:text-[#A35C3A]">Testimonials</a>
+                <a href="#journal" class="mobile-link hover:text-[#A35C3A]">Journal</a>
+                <a href="#contact" class="mobile-link hover:text-[#A35C3A]">Contact</a>
+                <a href="#contact" class="mt-2 inline-block text-center py-3 bg-[#A35C3A] text-white rounded-full font-medium">Book Session</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Asymmetric Split-Screen Hero -->
+    <section class="relative min-h-[90vh] flex items-center overflow-hidden py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-6 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Left Text Column -->
+            <div class="lg:col-span-7 space-y-8" data-aos="fade-right" data-aos-duration="1000">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EFECE6] border border-[#2C2A29]/10 text-xs font-semibold uppercase tracking-wider text-[#A35C3A]">
+                    <i data-lucide="camera" class="w-3.5 h-3.5"></i>
+                    <span data-field="tagline">Capturing the raw beauty of wild landscapes.</span>
+                </div>
+                
+                <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-[#2C2A29] leading-[1.1]" data-field="hero_headline">
+                    Stunning Photography Rooted in the Scottish Highlands
+                </h1>
+                
+                <p class="text-lg sm:text-xl text-[#2C2A29]/80 font-light max-w-2xl leading-relaxed" data-field="hero_subtext">
+                    Based in Edinburgh, Ruairidh McGlynn brings remote wilderness and striking commercial visuals to life through a distinctive lens. Book a session today and experience cinematic storytelling at its absolute finest.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                    <a href="#estimator" class="px-8 py-4 bg-[#2C2A29] text-white font-medium rounded-full hover:bg-[#A35C3A] transition-colors shadow-md flex items-center gap-2">
+                        <span>Estimate Project Quote</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#portfolio" class="px-8 py-4 bg-transparent border border-[#2C2A29]/30 text-[#2C2A29] font-medium rounded-full hover:border-[#2C2A29] transition-colors">
+                        View Featured Works
+                    </a>
+                </div>
+
+                <!-- Trust Stats Row injected by App.js -->
+                <div id="stats-row" class="grid grid-cols-3 gap-6 pt-8 border-t border-[#2C2A29]/10">
+                    <!-- Populated dynamically -->
+                </div>
+            </div>
+
+            <!-- Right Overlapping Vertical Portrait Stack -->
+            <div class="lg:col-span-5 relative" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                <div class="relative w-full max-w-md mx-auto aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-[#EFECE6]">
+                    <img id="hero-img" src="https://pixabay.com/get/g3ed94360b41d9fe60ad1ab661eb6e70baa41dea356fdbcf5f3ae4088d323864981ca80960019b9ea7a620c63270f0db9fdba7fad94d8ee4f1ea36b6ed4207bdf_1280.jpg" alt="Ruairidh McGlynn Photography" class="w-full h-full object-cover">
+                </div>
+                <!-- Overlapping badge/card -->
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl border border-[#2C2A29]/10 max-w-[240px] hidden sm:block" data-aos="fade-up" data-aos-delay="400">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div class="w-10 h-10 rounded-full bg-[#A35C3A]/10 flex items-center justify-center text-[#A35C3A]">
+                            <i data-lucide="award" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-[#2C2A29]/60 font-medium">Recognition</p>
+                            <p class="text-sm font-bold font-serif">Award Winning</p>
+                        </div>
+                    </div>
+                    <p class="text-xs text-[#2C2A29]/70">Documentary excellence across wild and urban terrain.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Alternating Storytelling Section: About -->
+    <section id="about" class="py-24 bg-[#EFECE6] border-y border-[#2C2A29]/10">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+            
+            <div class="lg:col-span-6 relative" data-aos="fade-right">
+                <div class="aspect-[4/3] rounded-3xl overflow-hidden shadow-xl border-4 border-[#F9F6F0]">
+                    <img id="about-img" src="https://pixabay.com/get/g39df7ea1255a9958c58a14cca2e96ae2f7eddeacbc70def0b97e5e3dfa5e73054a25bf616e9e1ba3379a0897e75fadf0c587ea6cddc27d790bd1bd29811c9663_1280.jpg" alt="About Ruairidh McGlynn" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute -top-6 -right-6 w-24 h-24 bg-[#A35C3A]/10 rounded-full -z-10 blur-xl"></div>
+            </div>
+
+            <div class="lg:col-span-6 space-y-6" data-aos="fade-left">
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#A35C3A]">Our Philosophy</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight text-[#2C2A29]" data-field="about_headline">
+                    Why Edinburgh Clients Choose Ruairidh McGlynn
+                </h2>
+                <p class="text-lg text-[#2C2A29]/80 font-light leading-relaxed" data-field="about_text">
+                    Rooted in Scotland's dramatic landscapes, Ruairidh McGlynn delivers uncompromising visual storytelling built on years of remote field experience. Every frame is meticulously composed to reflect the raw character of our subjects, blending technical mastery with artistic vision. We pride ourselves on authentic partnerships, ensuring your unique narrative is captured with unmatched precision.
+                </p>
+                
+                <!-- Pull Quote -->
+                <blockquote class="border-l-2 border-[#A35C3A] pl-6 py-2 italic font-serif text-xl text-[#2C2A29]">
+                    "Photography is not merely about recording what is visible; it is about revealing the unseen emotion within the landscape."
+                </blockquote>
+
+                <div class="pt-4 flex items-center gap-6">
+                    <div>
+                        <p class="font-serif text-3xl font-bold text-[#A35C3A]">100%</p>
+                        <p class="text-xs text-[#2C2A29]/70 uppercase tracking-wider">Authentic Capture</p>
+                    </div>
+                    <div class="w-px h-12 bg-[#2C2A29]/20"></div>
+                    <div>
+                        <p class="font-serif text-3xl font-bold text-[#A35C3A]">EDIN</p>
+                        <p class="text-xs text-[#2C2A29]/70 uppercase tracking-wider">Based in Scotland</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Interactive Project Quote Estimator -->
+    <section id="estimator" class="py-24 max-w-5xl mx-auto px-6">
+        <div class="bg-white rounded-3xl p-8 sm:p-12 shadow-xl border border-[#2C2A29]/10" data-aos="fade-up">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#A35C3A]">Transparent Planning</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2 text-[#2C2A29]" data-field="estimator_title">
+                    Photography Project Quote Estimator
+                </h2>
+                <p class="text-[#2C2A29]/70 mt-2 text-sm">Customize your requirements below to instantly generate a transparent cost projection.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Controls -->
+                <div class="lg:col-span-7 space-y-8">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <label class="font-medium text-sm text-[#2C2A29]" data-field="estimator_unit_label">Project Scope / Units (1–10)</label>
+                            <span id="est-scope-val" class="font-serif font-bold text-lg text-[#A35C3A]">3</span>
+                        </div>
+                        <input type="range" id="est-scope" min="1" max="10" value="3" class="w-full accent-[#A35C3A] cursor-pointer">
+                    </div>
+
+                    <div>
+                        <label class="block font-medium text-sm text-[#2C2A29] mb-4">Optional Add-ons & Enhancements</label>
+                        <div id="est-addons" class="space-y-3">
+                            <!-- Injected by app.js -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Summary Box -->
+                <div class="lg:col-span-5 bg-[#F9F6F0] p-8 rounded-2xl border border-[#2C2A29]/10 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold mb-4">Estimated Investment</h3>
+                        <p class="text-xs text-[#2C2A29]/70 mb-6">This price serves as a baseline estimate. Final proposals are tailored to exact project logistics.</p>
+                        
+                        <div class="text-4xl font-serif font-bold text-[#A35C3A] mb-6" id="est-total">
+                            $500
+                        </div>
+
+                        <ul class="space-y-2 text-sm text-[#2C2A29]/80 border-t border-[#2C2A29]/10 pt-4 mb-8">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#A35C3A]"></i> Upfront written estimate</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#A35C3A]"></i> High-res digital gallery</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-[#A35C3A]"></i> Fully insured & licensed</li>
+                        </ul>
+                    </div>
+
+                    <button id="lock-est-btn" class="w-full py-4 bg-[#A35C3A] text-white font-medium rounded-full hover:bg-[#8A4C2E] transition-colors shadow-md text-center">
+                        Lock In This Estimate & Book
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section with Filter -->
+    <section id="services" class="py-24 bg-[#EFECE6] border-y border-[#2C2A29]/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-[#A35C3A]">What We Offer</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold mt-2 text-[#2C2A29]">Tailored Photography Services</h2>
+                </div>
+                <!-- Service Filters -->
+                <div id="service-filters" class="flex flex-wrap gap-2 mt-6 md:mt-0">
+                    <!-- Populated by app.js -->
+                </div>
+            </div>
+
+            <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Populated by app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery / Lightbox -->
+    <section id="portfolio" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+            <span class="text-xs font-semibold uppercase tracking-wider text-[#A35C3A]">Visual Archive</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold mt-2 text-[#2C2A29]">Featured Portfolio</h2>
+            <p class="text-[#2C2A29]/70 mt-3">Click any image to explore high-resolution storytelling in detail.</p>
+        </div>
+
+        <div id="portfolio-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Populated by app.js -->
+        </div>
+    </section>
+
+    <!-- Editorial Client Testimonials Carousel -->
+    <section id="testimonials" class="py-24 bg-[#EFECE6] border-y border-[#2C2A29]/10 overflow-hidden">
+        <div class="max-w-5xl mx-auto px-6 text-center mb-12">
+            <span class="text-xs font-semibold uppercase tracking-wider text-[#A35C3A]">Client Words</span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold mt-2 text-[#2C2A29]">Stories from Our Partners</h2>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-6">
+            <div id="testimonials-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Populated by app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Journal / Blog Section -->
+    <section id="journal" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+            <div>
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#A35C3A]">Field Notes</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold mt-2 text-[#2C2A29]">From the Journal</h2>
+            </div>
+            <p class="text-[#2C2A29]/70 max-w-md mt-4 md:mt-0 text-sm">Insights on lighting, wilderness survival, and translating commercial briefs into timeless art.</p>
+        </div>
+
+        <div id="blog-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Populated by app.js -->
+        </div>
+    </section>
+
+    <!-- Careers / Open Roles -->
+    <section class="py-24 bg-[#EFECE6] border-y border-[#2C2A29]/10">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#A35C3A]">Join the Studio</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2 text-[#2C2A29]">Current Career Opportunities</h2>
+                <p class="text-[#2C2A29]/70 mt-2 text-sm">We are always looking for passionate creatives and coordinators based in Edinburgh.</p>
+            </div>
+
+            <div id="careers-list" class="space-y-6">
+                <!-- Populated by app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ & Downloadable Pricing PDF Section -->
+    <section class="py-24 max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+        <div class="lg:col-span-6 space-y-6">
+            <span class="text-xs font-semibold uppercase tracking-wider text-[#A35C3A]">Got Questions?</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-[#2C2A29]">Frequently Asked Questions</h2>
+            <p class="text-[#2C2A29]/70 text-sm leading-relaxed">Everything you need to know about our booking process, licensing, and session logistics.</p>
+            
+            <div id="faq-list" class="space-y-4 pt-4">
+                <!-- Populated by app.js -->
+            </div>
+        </div>
+
+        <div class="lg:col-span-6 bg-[#EFECE6] p-8 sm:p-12 rounded-3xl border border-[#2C2A29]/10">
+            <div class="w-12 h-12 rounded-full bg-[#A35C3A]/10 flex items-center justify-center text-[#A35C3A] mb-6">
+                <i data-lucide="file-text" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-[#2C2A29] mb-3">Download Pricing Guide PDF</h3>
+            <p class="text-[#2C2A29]/70 text-sm mb-6">Get our comprehensive 2026 rate card, package breakdowns, and commercial licensing tiers instantly delivered.</p>
+            
+            <form id="pdf-download-form" class="space-y-4" onsubmit="event.preventDefault(); alert('Pricing Guide PDF download initiated!');">
+                <input type="email" required placeholder="Enter your email address" class="w-full px-4 py-3.5 rounded-full bg-white border border-[#2C2A29]/20 text-[#2C2A29] text-sm focus:outline-none focus:border-[#A35C3A]">
+                <button type="submit" class="w-full py-4 bg-[#2C2A29] text-white font-medium rounded-full hover:bg-[#A35C3A] transition-colors shadow-md text-sm">
+                    Download PDF Guide
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Booking & Contact Section with Map & Availability Picker -->
+    <section id="contact" class="py-24 bg-[#EFECE6] border-t border-[#2C2A29]/10">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-16">
+            
+            <!-- Left Info & Map -->
+            <div class="lg:col-span-6 space-y-8">
+                <div>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-[#A35C3A]">Get in Touch</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold mt-2 text-[#2C2A29]">Let's Create Together</h2>
+                    <p class="text-[#2C2A29]/70 mt-4 text-sm leading-relaxed">Ready to book a session or discuss a commercial commission? Reach out via phone, email, or fill out the booking form.</p>
+                </div>
+
+                <div class="space-y-4 text-sm">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-[#A35C3A] shadow-sm">
+                            <i data-lucide="phone" class="w-4 h-4"></i>
+                        </div>
+                        <span data-field="phone" class="font-medium">+1 (555) 010-2400</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-[#A35C3A] shadow-sm">
+                            <i data-lucide="mail" class="w-4 h-4"></i>
+                        </div>
+                        <span class="font-medium">ruairidhmcglynn@gmail.com</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-[#A35C3A] shadow-sm">
+                            <i data-lucide="map-pin" class="w-4 h-4"></i>
+                        </div>
+                        <span data-field="address" class="font-medium">Edinburgh, Scotland</span>
+                    </div>
+                </div>
+
+                <!-- Google Map Embed -->
+                <div class="w-full h-64 rounded-2xl overflow-hidden shadow-md border border-[#2C2A29]/10">
+                    <iframe src="https://maps.google.com/maps?q=Edinburgh,+Scotland&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <!-- Right Booking Lead Form -->
+            <div class="lg:col-span-6 bg-white p-8 sm:p-12 rounded-3xl shadow-xl border border-[#2C2A29]/10">
+                <h3 class="font-serif text-2xl font-bold mb-2">Book a Session</h3>
+                <p class="text-xs text-[#2C2A29]/60 mb-6">Select your preferred details and we will respond within 24 hours.</p>
+
+                <form id="lead-form" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-[#2C2A29]/70 mb-1">Your Name</label>
+                        <input type="text" id="lead-name" required class="w-full px-4 py-3 rounded-xl bg-[#F9F6F0] border border-[#2C2A29]/20 text-sm focus:outline-none focus:border-[#A35C3A]" placeholder="Full Name">
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-[#2C2A29]/70 mb-1">Phone Number</label>
+                            <input type="tel" id="lead-phone" required class="w-full px-4 py-3 rounded-xl bg-[#F9F6F0] border border-[#2C2A29]/20 text-sm focus:outline-none focus:border-[#A35C3A]" placeholder="+1 555-0199">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-[#2C2A29]/70 mb-1">Email Address</label>
+                            <input type="email" id="lead-email" required class="w-full px-4 py-3 rounded-xl bg-[#F9F6F0] border border-[#2C2A29]/20 text-sm focus:outline-none focus:border-[#A35C3A]" placeholder="you@example.com">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-[#2C2A29]/70 mb-1">Select Service</label>
+                            <select id="lead-service" class="w-full px-4 py-3 rounded-xl bg-[#F9F6F0] border border-[#2C2A29]/20 text-sm focus:outline-none focus:border-[#A35C3A]">
+                                <option>Landscape & Wilderness</option>
+                                <option>Commercial Brand Shoot</option>
+                                <option>Editorial & Portrait</option>
+                                <option>Custom Project Consultation</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-[#2C2A29]/70 mb-1">Preferred Date</label>
+                            <input type="date" id="lead-date" class="w-full px-4 py-3 rounded-xl bg-[#F9F6F0] border border-[#2C2A29]/20 text-sm focus:outline-none focus:border-[#A35C3A]">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-[#2C2A29]/70 mb-1">Project Details / Location Notes</label>
+                        <textarea id="lead-details" rows="4" class="w-full px-4 py-3 rounded-xl bg-[#F9F6F0] border border-[#2C2A29]/20 text-sm focus:outline-none focus:border-[#A35C3A]" placeholder="Tell us about your vision..."></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 bg-[#A35C3A] text-white font-medium rounded-full hover:bg-[#8A4C2E] transition-colors shadow-md text-sm">
+                        Submit Booking Request
+                    </button>
+
+                    <div id="lead-success" class="hidden p-4 rounded-xl bg-[#A35C3A]/10 text-[#A35C3A] text-sm font-medium text-center">
+                        Thank you! Your booking request has been successfully submitted. We will be in touch shortly.
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#2C2A29] text-[#F9F6F0] py-16">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-12 items-center border-b border-white/10 pb-12">
+            <div class="md:col-span-6 space-y-4">
+                <span class="font-serif text-2xl font-bold tracking-tight text-white" data-field="business_name">Ruairidh McGlynn</span>
+                <p class="text-sm text-white/70 max-w-sm" data-field="tagline">Capturing the raw beauty of wild landscapes.</p>
+            </div>
+            <div class="md:col-span-6 flex flex-wrap md:justify-end gap-8 text-sm font-medium">
+                <a href="#about" class="hover:text-[#A35C3A] transition-colors">About</a>
+                <a href="#estimator" class="hover:text-[#A35C3A] transition-colors">Quote Estimator</a>
+                <a href="#portfolio" class="hover:text-[#A35C3A] transition-colors">Portfolio</a>
+                <a href="#services" class="hover:text-[#A35C3A] transition-colors">Services</a>
+                <a href="#contact" class="hover:text-[#A35C3A] transition-colors">Contact</a>
+                <a href="admin.html" class="text-[#A35C3A] hover:underline flex items-center gap-1">
+                    <i data-lucide="shield" class="w-4 h-4"></i> Owner Admin Panel
+                </a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-white/50">
+            <p>&copy; 2026 Ruairidh McGlynn. All rights reserved.</p>
+            <p class="mt-4 sm:mt-0">Award-Winning Agency Grade Architecture</p>
+        </div>
+    </footer>
+
+    <!-- Universal Modal Overlay -->
+    <div id="modal-overlay" class="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm hidden flex items-center justify-center p-6">
+        <div class="bg-white rounded-3xl max-w-2xl w-full p-8 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+            <button id="modal-close" class="absolute top-6 right-6 w-10 h-10 rounded-full bg-[#EFECE6] flex items-center justify-center text-[#2C2A29] hover:bg-[#2C2A29] hover:text-white transition-colors">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <div id="modal-body">
+                <!-- Dynamically injected modal content -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Default JSON Configuration -->
+    <script id="default-config" type="application/json">
+    {
+        "tagline": "Capturing the raw beauty of wild landscapes.",
+        "hero_headline": "Stunning Photography Rooted in the Scottish Highlands",
+        "hero_subtext": "Based in Edinburgh, Ruairidh McGlynn brings remote wilderness and striking commercial visuals to life through a distinctive lens. Book a session today and experience cinematic storytelling at its absolute finest.",
+        "about_headline": "Why Edinburgh Clients Choose Ruairidh McGlynn",
+        "about_text": "Rooted in Scotland's dramatic landscapes, Ruairidh McGlynn delivers uncompromising visual storytelling built on years of remote field experience. Every frame is meticulously composed to reflect the raw character of our subjects, blending technical mastery with artistic vision. We pride ourselves on authentic partnerships, ensuring your unique narrative is captured with unmatched precision.",
+        "stats": [
+            {"value": "10+", "label": "Years Experience"},
+            {"value": "500+", "label": "Happy Clients"},
+            {"value": "4.9★", "label": "Verified Rating"}
+        ],
+        "estimator_title": "Photography Project Quote Estimator",
+        "estimator_base_price": 200,
+        "estimator_unit_label": "Project Scope / Units (1–10)",
+        "estimator_addons": [
+            {"label": "Priority Same-Day Editing", "price": 100},
+            {"label": "Extended Commercial Licensing", "price": 250},
+            {"label": "Drone Aerial Coverage", "price": 150}
+        ],
+        "services": [
+            {
+                "title": "Landscape & Wilderness",
+                "category": "Core",
+                "price": "$350",
+                "description": "Breathtaking high-resolution prints and commercial landscape licensing. Captured across the Scottish Highlands and urban Edinburgh."
+            },
+            {
+                "title": "Commercial Brand Shoot",
+                "category": "Core",
+                "price": "$600",
+                "description": "Elevate your business identity with professional imagery tailored for digital and print. Includes full commercial usage rights and expert styling advice."
+            },
+            {
+                "title": "Editorial & Portrait",
+                "category": "Premium",
+                "price": "$950",
+                "description": "Striking, narrative-driven portraiture for publications, artists, and discerning individuals. Sessions take place at iconic Scottish locations or custom studio setups."
+            },
+            {
+                "title": "Custom Project Consultation",
+                "category": "Consultation",
+                "price": "Free Quote",
+                "description": "Let's discuss your unique vision, location scouting requirements, and project scope. We provide comprehensive, transparent proposals with no hidden fees."
+            }
+        ],
+        "portfolio": [
+            {
+                "title": "Highland Solitude",
+                "category": "Residential",
+                "image": "https://pixabay.com/get/g89143efbd6770dcfe7c4e2757da6f9ac4fe994ba438253743ad5f27db0dae104a4d7b8164c5b310e568ebb114c7742986251966f2016dd95de832dc3212af12b_1280.jpg"
+            },
+            {
+                "title": "Urban Edinburgh",
+                "category": "Commercial",
+                "image": "https://pixabay.com/get/gcff2f121856401d454988fa84922ac4ab0f57a16dc8d9f59a0910c9047a77019ec17e4626a97639ae1702b036e7fc865948b97684df07089b0d6b1ba20c105d4_1280.jpg"
+            },
+            {
+                "title": "Coastal Mist",
+                "category": "Featured",
+                "image": "https://pixabay.com/get/gc3cade46317acc2faa10f3919554d5198df9e00583d65d6106391721ace591f1e5f8c0ae6aa2f17f89ad4fa1dadd19cab5582b0ed739a6981a64046a2feec88f_1280.jpg"
+            },
+            {
+                "title": "Summit Light",
+                "category": "Custom",
+                "image": "https://pixabay.com/get/g89a41ab868e0a678e6a03a6deefaa30451ace0b7fc60a338ddd7fdb75cf8e8d29694d850cdf67164053d8e2ffe416935_1280.jpg"
+            }
+        ],
+        "blogs": [
+            {
+                "title": "Mastering Light in the Scottish Highlands",
+                "date": "Dec 2026",
+                "read_time": "4 min read",
+                "image": "https://pixabay.com/get/g89143efbd6770dcfe7c4e2757da6f9ac4fe994ba438253743ad5f27db0dae104a4d7b8164c5b310e568ebb114c7742986251966f2016dd95de832dc3212af12b_1280.jpg",
+                "summary": "Discover essential techniques for capturing dramatic weather and shifting natural light in remote terrain.",
+                "body": "Scotland's weather is notoriously unpredictable, offering photographers a masterclass in adaptability. When shooting in the Highlands, understanding how cloud cover diffuses harsh sunlight can make or break your composition. Always keep your gear protected against sudden mist while staying ready to capture fleeting moments of golden hour brilliance.\n\nComposing landscapes requires leading lines that draw the viewer deep into the frame. Utilizing natural elements like rivers, ridges, and ancient stone walls helps establish scale and depth. Patience remains your greatest asset, as waiting out a passing squall often yields the most extraordinary dramatic lighting.\n\nPost-processing should enhance rather than overpower the natural mood of the scene. Subtle adjustments to contrast and saturation preserve the authentic atmosphere of the Scottish wilderness. By respecting the environment and mastering your technical tools, you will produce timeless imagery that resonates with viewers."
+            },
+            {
+                "title": "Essential Gear for Remote Wilderness Shoots",
+                "date": "Nov 2026",
+                "read_time": "5 min read",
+                "image": "https://pixabay.com/get/gcff2f121856401d454988fa84922ac4ab0f57a16dc8d9f59a0910c9047a77019ec17e4626a97639ae1702b036e7fc865948b97684df07089b0d6b1ba20c105d4_1280.jpg",
+                "summary": "A comprehensive breakdown of lightweight cameras, weather-sealed lenses, and survival essentials.",
+                "body": "Venturing into remote Scottish terrain demands reliable, weather-sealed equipment that can withstand heavy rain and freezing temperatures. Traveling light is crucial when hiking several miles to a vantage point, meaning every lens choice must serve a distinct purpose. Prioritize versatile zooms over heavy prime collections to maintain mobility on steep trails.\n\nPower management is another critical factor during cold-weather excursions. Lithium-ion batteries drain rapidly in freezing conditions, so keeping spares close to your body heat is essential. Additionally, sturdy carbon-fiber tripods provide stability in high winds without adding unnecessary weight to your pack.\n\nSafety should never be compromised for the sake of a photograph. Always carry a reliable navigation system, emergency shelter, and adequate communication gear when exploring off-grid. Preparation ensures you can focus entirely on your artistic vision without worrying about unexpected environmental hazards."
+            },
+            {
+                "title": "Translating Commercial Briefs Into Art",
+                "date": "Oct 2026",
+                "read_time": "3 min read",
+                "image": "https://pixabay.com/get/gc3cade46317acc2faa10f3919554d5198df9e00583d65d6106391721ace591f1e5f8c0ae6aa2f17f89ad4fa1dadd19cab5582b0ed739a6981a64046a2feec88f_1280.jpg",
+                "summary": "How to merge corporate marketing objectives with striking, high-end photographic aesthetics.",
+                "body": "Commercial photography often requires balancing strict corporate guidelines with genuine creative expression. The key is to understand the brand's core values before lifting the camera, ensuring every shot aligns with their target audience. Collaboration with marketing teams from the outset prevents miscommunication and streamlines production.\n\nLighting and staging play pivotal roles in transforming a standard commercial product into a compelling visual story. Utilizing cinematic techniques within a studio or corporate environment adds depth and sophistication. Attention to detail during the shoot minimizes extensive retouching later, saving valuable time and resources.\n\nUltimately, successful commercial imagery evokes emotion while driving business results. When viewers connect with a brand on a visual level, loyalty naturally follows. Striving for authenticity in every commercial assignment guarantees long-term success for both photographer and client."
+            }
+        ],
+        "careers": [
+            {
+                "role": "Lead Photography Assistant",
+                "type": "Full-Time",
+                "location": "Edinburgh",
+                "pay": "Competitive",
+                "summary": "Support on-location shoots, manage digital asset workflows, and assist with lighting setups."
+            },
+            {
+                "role": "Studio & Project Coordinator",
+                "type": "Full-Time",
+                "location": "Edinburgh",
+                "pay": "Competitive",
+                "summary": "Manage client communications, scheduling, and commercial licensing agreements."
+            }
+        ],
+        "testimonials": [
+            {
+                "author": "Sarah M.",
+                "role": "Homeowner",
+                "quote": "Ruairidh captured our family portraits with incredible artistry and warmth. The final prints look stunning hanging in our Edinburgh home."
+            },
+            {
+                "author": "David K.",
+                "role": "Business Owner",
+                "quote": "Working with Ruairidh transformed our brand's online presence. His commercial work is top-tier and delivered on schedule."
+            },
+            {
+                "author": "Elena R.",
+                "role": "Property Manager",
+                "quote": "His eye for landscape and architectural composition is unmatched. We couldn't be happier with the results."
+            }
+        ],
+        "faqs": [
+            {
+                "q": "Do you provide upfront written estimates?",
+                "a": "Yes, clear transparent pricing before any work begins."
+            },
+            {
+                "q": "Are you licensed and insured in Edinburgh?",
+                "a": "Fully licensed, bonded, and insured."
+            },
+            {
+                "q": "How fast can we get started?",
+                "a": "Most appointments are scheduled within 24–48 hours."
+            }
+        ],
+        "business_name": "Ruairidh McGlynn",
+        "category": "Photographer",
+        "phone": "+1 (555) 010-2400",
+        "email": "ruairidhmcglynn@gmail.com",
+        "address": "Edinburgh, Scotland",
+        "hero_image": "https://pixabay.com/get/g3ed94360b41d9fe60ad1ab661eb6e70baa41dea356fdbcf5f3ae4088d323864981ca80960019b9ea7a620c63270f0db9fdba7fad94d8ee4f1ea36b6ed4207bdf_1280.jpg",
+        "about_image": "https://pixabay.com/get/g39df7ea1255a9958c58a14cca2e96ae2f7eddeacbc70def0b97e5e3dfa5e73054a25bf616e9e1ba3379a0897e75fadf0c587ea6cddc27d790bd1bd29811c9663_1280.jpg"
+    }
+    </script>
+
+    <!-- App Script -->
+    <script src="app.js"></script>
+    <script>
+        // Initialize AOS animations and Lucide icons after app.js loads and injects content
+        document.addEventListener('DOMContentLoaded', () => {
+            AOS.init({ once: true, duration: 800 });
+            if (window.lucide) {
+                lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>
